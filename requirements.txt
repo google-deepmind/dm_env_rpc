@@ -2,4 +2,5 @@
 # Please install other requirements via pip install.
 
 absl-py==2.1.0
+dm-env[test_utils]
 pytest==8.2.2
