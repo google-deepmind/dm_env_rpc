@@ -3,4 +3,4 @@
 
 absl-py==2.1.0
 dm-env[test_utils]
-pytest==8.2.2
+pytest>=9.0.3

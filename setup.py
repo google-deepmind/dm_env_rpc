@@ -123,7 +123,7 @@ setup(
         'numpy',
         'protobuf>=3.8',
     ],
-    python_requires='>=3.8',
+    python_requires='>=3.11',
     setup_requires=['grpcio-tools', 'importlib_resources'],
     extras_require={
         'examples': ['pygame'],
@@ -141,10 +141,9 @@ setup(
         'Operating System :: POSIX :: Linux',
         'Operating System :: Microsoft :: Windows',
         'Operating System :: MacOS :: MacOS X',
-        'Programming Language :: Python :: 3.8',
-        'Programming Language :: Python :: 3.9',
-        'Programming Language :: Python :: 3.10',
         'Programming Language :: Python :: 3.11',
+        'Programming Language :: Python :: 3.12',
+        'Programming Language :: Python :: 3.13',
         'Topic :: Scientific/Engineering :: Artificial Intelligence',
     ],
 )
