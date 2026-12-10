@@ -82,7 +82,7 @@ class _RepeatedFieldPacker(Packer):
 
   def unpack(self, proto: TensorOrTensorSpecValue) -> np.ndarray:
     payload = getattr(proto, self._name)
-    return np.fromiter(payload.array, self.np_type, len(payload.array))
+    return np.asarray(payload.array)
 
 
 class _BytesPacker(Packer):
