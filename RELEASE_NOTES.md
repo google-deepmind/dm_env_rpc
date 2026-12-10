@@ -1,5 +1,16 @@
 # Release Notes
 
+## [1.2.0]
+
+*   Drop support for Python 3.8-3.10 (now requiring Python >=3.11) and add
+    support for Python 3.12 and 3.13.
+*   Use `np.asarray` for faster tensor unpacking.
+*   Fix bug when packing into the same proto twice
+    ([GitHub issue #4](https://github.com/deepmind/dm_env_rpc/issues/4)).
+*   Fix NumPy 2.5 deprecation warning when reshaping arrays in `tensor_utils`.
+*   Update test dependencies in `requirements.txt` (`pytest>=9.0.3` and
+    `dm-env[test_utils]` for `dm-env` 2.0 compatibility).
+
 ## [1.1.7]
 
 *   Support for NumPy 2.x.
